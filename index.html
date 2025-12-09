@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fish It🐟: Secret Fish Chance Calculator</title>
+<link rel="icon" type="image/x-icon" href="/img/fishit.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1 class="footer-link">Fish It🐟: Secret Chance Calculator</h1>
+<div class="container">
+  <label>Luck Kamu: (%)</label>
+  <input type="number" id="luckInput" placeholder="Contoh: 25" />
+  <label>Pilih Ikan Secret:</label>
+  <div id="fishRadioList" class="fish-radio"></div>
+  <button id="calcBtn">Hitung Probabiltas*</button>
+  <div class="result" id="resultBox">Masukkan luck untuk menghitung.</div>
+  <p style="font-size: 12px; margin-top: 10px;">
+    * Perhitungan yang dilakukan hanyalah perkiraan saja, jadi tidak sepenuhnya benar.
+  </p>
+  <p id="last-updated" style="font-size: 14px; margin-top: 10px;">
+    Mengambil data pembaruan...
+  </p>
+</div>
+<script src="js/fishlist.js"></script>
+<script src="js/main.js"></script>
+<footer class="app-footer">
+  Made with <span class="heart">❤</span> by <a href="https://github.com/DreamyPeople" target="_blank" class="footer-link">
+    DreamyPeople
+  </a>
+</footer>
+</body>
+</html>
