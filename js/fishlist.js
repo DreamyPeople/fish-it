@@ -6,7 +6,7 @@ const fishList = [
   { "name": "Panther Eel", "rarity": 650000, "image": "panther_eel.png" },
   { "name": "Worm Fish", "rarity": 3000000, "image": "worm_fish.png" },
   { "name": "Robot Kraken", "rarity": 3500000, "image": "robot_kraken.png" },
-  { "name": "Thin Armor Shark", "rarity": 800000, "image": "thin_armor_shark.png" },
+  { "name": "Thin Armor Shark", "rarity": 300000, "image": "thin_armor_shark.png" },
   { "name": "Monster Shark", "rarity": 2500000, "image": "monster_shark.png" },
   { "name": "Frostborn Shark", "rarity": 500000, "image": "frostborn_shark.png" },
   { "name": "Giant Squid", "rarity": 800000, "image": "giant_squid.png" },
@@ -36,4 +36,5 @@ fishList.sort((a, b) => {
   if (nameA < nameB) return -1;
   if (nameA > nameB) return 1;
   return 0;
+
 });
